@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="style.css">
+    <title>Free Passport Photo Sheet Maker (A4 PDF)</title>
+</head>
+<body>
+    <div class="layout">
+
+        <aside class="side-ad left-ad">
+        LEFT AD
+        </aside>
+
+        <main class="content">
+            <h1>
+            Upload Once, Get 20+ photos arranged in one page for FREE!!
+            </h1>
+            <h2>
+                Free passport photo sheet maker for exams, applications, and photo printing
+            </h2>
+            <input type="file" id="upload" accept="image/*">
+            <br>
+
+            <p>Dont worry😄Photos never leave your device✅</p>
+
+            <label for="layout">Choose layout:</label>
+            <br>
+            <select id="layout">
+            <option value="passport">Passport only</option>
+            <option value="stamp">Stamp only</option>
+            <option value="combo">Half Passport + Half Stamp</option>
+            </select>
+            <br><br>
+
+            <button onclick="generate()">GENERATE PDF</button>
+            <button id="downloadBtn" onclick="downloadPDF()" disabled>Download PDF</button>
+            <a id="download" style="display:none">DOWNLOAD PDF</a>
+
+            <div class="canvas-wrapper">
+                <canvas id="canvas"></canvas>
+            </div>
+            
+            <br>
+
+            <a href="about.html">About</a> |
+            <a href="privacy.html">Privacy</a>
+
+
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+            
+            <script src="script.js"></script>
+        </main>
+
+        
+        <aside class="side-ad right-ad">
+        RIGHT AD
+        </aside>
+    </div>
+   
+</body>
+</html>
