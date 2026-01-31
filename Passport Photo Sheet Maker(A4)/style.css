@@ -38,6 +38,7 @@ h1 {
     margin-bottom: 10px;
     font-size: 2rem;
     background: linear-gradient(90deg, #38bdf8, #818cf8);
+    background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
@@ -168,7 +169,30 @@ canvas {
     grid-template-columns: 1fr;
   }
 
-  .side-ad {
-    display: none;
-  }
+  .left-ad {
+        order: -1;
+        min-height: 100px;
+        padding: 0;
+    }
+
+    /* CONTENT stays in middle */
+    .content {
+        order: 0;
+    }
+
+    /* RIGHT AD → BOTTOM */
+    .right-ad {
+        order: 1;
+        min-height: auto;
+        padding: 0;
+    }
+     .side-ad {
+        width: 100vw;
+        margin-left: calc(-50vw + 50%);
+        border-radius: 0;
+        min-height: 100px;
+        padding: 8px 0;
+    }
+
 }
+
