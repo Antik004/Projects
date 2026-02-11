@@ -75,15 +75,3 @@ function downloadPDF() {
   generatedPDF.save("passport-photo-sheet.pdf");
 }
 
-
-let adsLoaded = false;
-
-document.getElementById("upload").addEventListener("change", () => {
-  if (adsLoaded) return;
-  adsLoaded = true;
-
-  document.querySelectorAll('.adsbygoogle').forEach(ad => {
-    (adsbygoogle = window.adsbygoogle || []).push({});
-  });
-});
-
